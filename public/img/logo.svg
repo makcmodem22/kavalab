@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
-  <title id="t">КаваLab</title>
-  <rect width="64" height="64" fill="#16130f"/>
-  <!-- келих із шарами: знак «формули» напою -->
-  <path d="M17 12h30l-4.5 40h-21z" fill="#f4f1ea"/>
-  <path d="M19.9 32h24.2l-2.3 20H22.2z" fill="#e5432a"/>
-  <path d="M18.7 23h26.6" stroke="#16130f" stroke-width="3"/>
-  <path d="M17 12h30l-4.5 40h-21z" fill="none" stroke="#f4f1ea" stroke-width="3.5" stroke-linejoin="round"/>
-</svg>

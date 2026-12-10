@@ -21,7 +21,7 @@ export const TOPICS = ['feedback', 'booking', 'catering', 'job', 'other'];
 
 /**
  * Форматує довільне введення в маску +38 (0XX) XXX-XX-XX.
- * Використовується як резервний варіант, якщо бібліотека IMask не завантажилась з CDN.
+ * Маска власна, без сторонніх бібліотек: її викликає contact.js під час введення номера.
  */
 export function formatPhone(raw) {
   let digits = String(raw ?? '').replace(/\D/g, '');

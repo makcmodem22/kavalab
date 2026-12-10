@@ -51,7 +51,7 @@ public/              ← те, що публікується
     glass.js         келих із шарами (спільний для головної та конструктора)
     art.js           генератор SVG-ілюстрацій напоїв
     builder.js, menu.js, home.js, about.js, contact.js — логіка окремих сторінок
-  img/               логотип, плакати галереї, схема проїзду, OG-картинка, іконки
+  img/               плакати галереї, OG-картинка, іконки (логотип і схема проїзду вбудовані в HTML як SVG)
 tests/               юніт-тести pricing, formula, hours і validation
 .github/workflows/   CI/CD
 ```
